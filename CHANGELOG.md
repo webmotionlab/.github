@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+Updated the collection index and documented the policy on example submissions.
+
 Updated the organization showcase for 400 examples across 28 collections with customizable framework exports.
 
 Linked the public catalog, category pages and updated example counts.
