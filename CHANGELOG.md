@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+Updated the organization showcase for 400 examples across 28 collections with customizable framework exports.
+
 Linked the public catalog, category pages and updated example counts.
 
 ## 0.1.0 · source preview
